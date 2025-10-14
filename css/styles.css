@@ -1,0 +1,71 @@
+/* Color Palette
+#D4D4DD - color 1
+#979EBA - color 2
+#7F8AA9 - color 3
+#A2A0B5 - color 4
+*/
+
+/* Global styles 
+------------------------------------*/
+body {
+    background: white;
+    font-family: "Funnel Display", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+}
+
+h1 {
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 750;
+    font-style: normal;
+    font-variation-settings:
+        "wdth" 100;
+    font-size: 1.6em;
+}
+
+h2 {
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 750;
+    font-style: normal;
+    font-variation-settings:
+        "wdth" 100;
+    font-size: 1.4em;
+}
+
+h3, h4 {
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 750;
+    font-style: normal;
+    font-variation-settings:
+        "wdth" 100;
+    font-size: 0.9em;
+}
+
+/* Header & Footer 
+------------------------------------*/
+
+header {
+    background: #D4D4DD;
+}
+
+.footer {
+    background: #A2A0B5;
+}
+
+/* Work Experience
+------------------------------------*/
+
+.work {
+    background: #979EBA; 
+}
+
+
+/* Education
+------------------------------------*/
+
+.education {
+    background: #7F8AA9;
+}
